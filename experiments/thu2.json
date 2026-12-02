@@ -1,0 +1,14 @@
+{
+  "note": "Giảm synthetic xuống 100 ảnh và chỉ lọc ảnh ban ngày không sương mù để gần miền ảnh thật hơn.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "fog": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
